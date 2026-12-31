@@ -1,0 +1,5 @@
+# Container Data volume
+data
+
+# Local environment variables
+.env

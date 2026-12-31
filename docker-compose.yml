@@ -1,0 +1,21 @@
+name: project-name
+
+services:
+  oracle-db:
+    image: container-registry.oracle.com/database/express:21.3.0-xe
+    ports:
+    - ${HOST_PORT_LISTENER}:1521
+    expose:
+    - 1521
+    env_file:
+    - .env
+    volumes:
+    - ./data:/opt/oracle/oradata
+    - ./setup:/opt/oracle/scripts/setup
+    networks:
+    - project-name_network
+
+networks:
+  project-name_network:
+    name: project-name_network
+    external: true
