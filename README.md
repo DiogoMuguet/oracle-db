@@ -10,8 +10,7 @@ This repository contains a setup for running an Oracle Database service in a Doc
 
 1. Clone this repository:
     ```bash
-    git clone https://...
-    cd oracle-db
+    git clone https://github.com/DiogoMuguet/oracle-db.git && cd oracle-db
     ```
 
 2. Update `docker-compose`:
@@ -26,8 +25,7 @@ This repository contains a setup for running an Oracle Database service in a Doc
 
 4. Create `data` folder at **project root** with the required permissions:
     ```bash
-    mkdir data
-    chmod 777 data
+    mkdir data && chmod 777 data
     ```
 
 5. Start the Oracle DB service:
