@@ -24,17 +24,23 @@ This repository contains a setup for running an Oracle Database service in a Doc
     3. Set usernames (`ORACLE_PDB_ADMIN` and `APP_DB_USER`)
     4. Set passwords (`ORACLE_PDB_ADMIN_PWD` and `APP_DB_PWD`)
 
-4. Start the Oracle DB service:
+4. Create `data` folder at **project root** with the required permissions:
+    ```bash
+    mkdir data
+    chmod 777 data
+    ```
+
+5. Start the Oracle DB service:
     ```bash
     docker compose up -d
     ```
 
-5. Access the database:
+6. Access the database:
     - Host: `localhost`
     - Port: `HOST_PORT_LISTENER`
     - Default credentials: Refer to the `.env` file.
 
-6. Stop the service:
+7. Stop the service:
     ```bash
     docker compose down
     ```
