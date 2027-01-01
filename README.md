@@ -27,11 +27,11 @@ This repository contains a setup for running an Oracle Database service in a Doc
 
 4. Update `docker-compose`:
 
-*NOTE: follow this step to ensure full compatibility with pre-existing Docker environments, ignore if the service will only respond at host port*
+    *NOTE: follow this step to ensure full compatibility with pre-existing Docker environments, ignore if the service will only respond at host port*
 
-    - Set project name
-    - Set network configuration
-
+    - Set **project name**
+    - Set **network configuration**
+<br>
 
 5. Create `data` folder at **project root** with the required permissions:
     ```bash
