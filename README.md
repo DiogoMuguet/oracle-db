@@ -13,32 +13,43 @@ This repository contains a setup for running an Oracle Database service in a Doc
     git clone https://github.com/DiogoMuguet/oracle-db.git && cd oracle-db
     ```
 
-2. Update `docker-compose`:
-    1. Set project name
-    2. Set network configuration
+2. Create an `.env` file from `.env.example`: 
+    ```bash
+    cp .env.example .env
+    ```
 
-3. Update `.env`:
-    1. Set host port (`HOST_PORT_LISTENER`)
-    2. Set database name (`ORACLE_PDB_NAME`)
-    3. Set usernames (`ORACLE_PDB_ADMIN` and `APP_DB_USER`)
-    4. Set passwords (`ORACLE_PDB_ADMIN_PWD` and `APP_DB_PWD`)
+3. Update the following variables at `.env`:
+    - `HOST_PORT_LISTENER`: host port in which the service will accept requests
+    - `ORACLE_PDB_NAME`: database name
+    - `ORACLE_PDB_ADMIN` and `APP_DB_USER`: admin and application user names
+    - `ORACLE_PDB_ADMIN_PWD` and `APP_DB_PWD`: admin and application user passwords 
+<br>
 
-4. Create `data` folder at **project root** with the required permissions:
+4. Update `docker-compose`:
+
+*NOTE: follow this step to ensure full compatibility with pre-existing Docker environments, ignore if the service will only respond at host port*
+
+    - Set project name
+    - Set network configuration
+
+
+5. Create `data` folder at **project root** with the required permissions:
     ```bash
     mkdir data && chmod 777 data
     ```
 
-5. Start the Oracle DB service:
+6. Start the Oracle DB service:
     ```bash
     docker compose up -d
     ```
 
-6. Access the database:
+7. Access the database:
     - Host: `localhost`
     - Port: `HOST_PORT_LISTENER`
     - Default credentials: Refer to the `.env` file.
+<br>
 
-7. Stop the service:
+8. Stop the service:
     ```bash
     docker compose down
     ```
