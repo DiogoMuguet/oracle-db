@@ -23,7 +23,6 @@ This repository contains a setup for running an Oracle Database service in a Doc
     - `ORACLE_PDB_NAME`: database name
     - `ORACLE_PDB_ADMIN` and `APP_DB_USER`: admin and application user names
     - `ORACLE_PDB_ADMIN_PWD` and `APP_DB_PWD`: admin and application user passwords 
-<br>
 
 4. Update `docker-compose`:
 
@@ -31,7 +30,6 @@ This repository contains a setup for running an Oracle Database service in a Doc
 
     - Set **project name**
     - Set **network configuration**
-<br>
 
 5. Create `data` folder at **project root** with the required permissions:
     ```bash
@@ -47,7 +45,6 @@ This repository contains a setup for running an Oracle Database service in a Doc
     - Host: `localhost`
     - Port: `HOST_PORT_LISTENER`
     - Default credentials: Refer to the `.env` file.
-<br>
 
 8. Stop the service:
     ```bash
